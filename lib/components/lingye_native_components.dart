@@ -33,7 +33,7 @@ class _NativeWidgetState extends State<LingYeNativeWidget>
   void initState() {
     super.initState();
     width = widget.realWidth.toDouble();
-    Future.delayed(Duration(seconds: 3), () {
+    Future.delayed(Duration(seconds: 4), () {
       final adCallBack = CommonAdCallBack(
       onAdLoadSuccess: (code, message) {
         debugPrint("cj-log-信息流加载成功");

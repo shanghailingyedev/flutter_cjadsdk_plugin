@@ -12,8 +12,6 @@ class LingYeIconView: NSObject, FlutterPlatformView {
     
     let contentView = UIView()
     
-    
-    
     func view() -> UIView {
         return contentView
     }

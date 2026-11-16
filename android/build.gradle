@@ -56,27 +56,30 @@ android {
 
         // wm（mini）、fw（定制）、zf、blk、qm、彗星icon、芒果
         // 自有预算
-        implementation 'cj.mobile:lywm-m:7.9.19.28' 
-        implementation 'cj.mobile:mp-d:3.0.25'
-        implementation 'cj.mobile:lyzf:2.7.6'
-        implementation 'cj.mobile:lyblk:2.2.8.3'
+        implementation 'cj.mobile:lywm:7.10.21.38'
+        implementation 'cj.mobile:mp:3.0.25.1'
+        // implementation 'cj.mobile:lyzf:2.7.6'
+        implementation 'cj.mobile:lyblk:2.3.0'
         implementation 'cj.mobile:lyicon:2.7.4'
-        implementation 'cj.mobile:lmg:1.0.7'
+        implementation 'cj.mobile:lmg:1.2.1'
+        implementation 'cj.mobile:lysy:4.2.9.2'
 
         // 主包
-        implementation 'cj.mobile:lyAd-fwly:3.6.5.1'
+        implementation 'cj.mobile:lyAd:3.6.6'
 
         // other
         // implementation 'cj.mobile:anythink:6.6.22'
-        implementation 'cj.mobile:hl:3.482.17.448'
+        implementation 'cj.mobile:lyky:6.5.68.4'
+     
+        // implementation 'cj.mobile:hl:3.482.17.448'
 
         // // 联盟SDK        
-        // implementation "com.pangle.cn:mediation-sdk:7.8.1.4"
+        implementation "com.pangle.cn:mediation-sdk:7.8.1.4"
         // implementation 'cj.mobile:ks:5.6.10.1'
         // implementation 'cj.mobile:bd:9.460'
-        // implementation 'cj.mobile:gdt:4.701.1571'
+        implementation 'cj.mobile:gdt:4.701.1571'
 
-
+        // wm、fw、csj、gdt、blk、ky、sy、mg、icon
         implementation 'com.squareup.okhttp3:okhttp:3.12.0'
         implementation 'com.github.bumptech.glide:glide:4.12.0'
         implementation 'androidx.recyclerview:recyclerview:1.0.0'
