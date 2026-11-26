@@ -10,7 +10,7 @@ class LingYeTools: NSObject {
     
     var iconView: LingYeIconView?
     
-    var nativeView: LingYeIconView?
+    var nativeView: LingYeNativeView?
     
     static let shared: LingYeTools = LingYeTools()
     

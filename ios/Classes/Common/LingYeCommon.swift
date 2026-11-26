@@ -45,6 +45,7 @@ class LingYeAdSdkCallBackMethodNames: NSObject {
     static let nativeAdOnShow      = "nativeAdOnShow";        // 已经显示
     static let nativeAdOnClick     = "nativeAdOnClick";       // 点击事件
     static let nativeAdOnClose     = "nativeAdOnClose";       // 关闭事件
+    static let nativeAdLoadUpdateSize = "nativeAdLoadUpdateSize";  // 更新宽高
     
     // Icon相关回调
     static let iconAdLoadSuccess    = "iconAdLoadSuccess";   // 加载成功
