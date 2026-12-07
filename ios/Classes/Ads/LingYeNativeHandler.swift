@@ -51,11 +51,9 @@ extension LingYeNativeHandler: CJNativeAdDelegate {
     }
     
     func nativeExpressAdLoadFailed(_ nativeExpressAd: Any, error: any Error) {
-        guard let errMsg = error.localizedDescription else {
-            LingYeBaseRegister.shared.sendToFlutter(method: LingYeAdSdkCallBackMethodNames.nativeAdLoadFailed, arguments: ["code": 0, "message": "信息流加载失败,内部错误"]);
-            return
-        }
-        LingYeBaseRegister.shared.sendToFlutter(method: LingYeAdSdkCallBackMethodNames.nativeAdLoadFailed, arguments: ["code": 0, "message": errMsg]);
+        var msg : String = error.localizedDescription;
+        if msg.isEmpty { msg = "内部发生错误"; }
+        LingYeBaseRegister.shared.sendToFlutter(method: LingYeAdSdkCallBackMethodNames.nativeAdLoadFailed, arguments: ["code": 0, "message": msg]);
     }
     
     func nativeExpressAd(onClicked nativeExpressView: Any) {

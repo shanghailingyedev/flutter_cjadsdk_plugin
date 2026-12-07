@@ -302,9 +302,9 @@ class _MyAppState extends State<MyApp> {
               if (index == 6) {
                 return getIconView();
               }
-              if (index == 7) {
-                return getNativeView();
-              }
+              // if (index == 7) {
+              //   return getNativeView();
+              // }
               return MaterialButton (
                  color: Colors.black,
                  textColor: Colors.white,
